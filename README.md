@@ -6,21 +6,23 @@
 
 _____________________________________________________________________
 
+## 👩‍💻 Sobre mí
 
-Sobre mi:
+Soy QA Engineer Junior, con formación en aseguramiento de la calidad del software y experiencia práctica en proyectos de testing manual, automatización de pruebas y validación de APIs.
 
- 🔍 Atención al detalle y pensamiento analítico  
- 🤝 Buena comunicación y trabajo en equipo  
- 🚀 Aprendizaje continuo y mejora constante  
- 👩‍💻 Interés en automatización y calidad de software  
+Durante mi formación en TripleTen he trabajado en proyectos donde he aplicado conocimientos de diseño y ejecución de casos de prueba, identificación y documentación de errores, y automatización utilizando Python, Selenium WebDriver y Pytest.
 
-<!--
-**munozyenimaritza-tech/munozyenimaritza-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me caracterizo por mi atención al detalle, pensamiento analítico y compromiso con el aprendizaje continuo. Me interesa seguir desarrollándome en el área de QA y contribuir a la creación de productos digitales confiables y de calidad.
 
-Sobre mi:
+### 🔍 Lo que puedo aportar
 
-- 🔍 Atención al detalle y pensamiento analítico  
-- 🤝 Buena comunicación y trabajo en equipo  
-- 🚀 Aprendizaje continuo y mejora constante  
-- 👩‍💻 Interés en automatización y calidad de software  
--->
+- Diseño y ejecución de casos de prueba.
+- Testing funcional y pruebas de API.
+- Automatización con Python, Selenium y Pytest.
+- Identificación, documentación y seguimiento de bugs con Jira.
+- Análisis de requerimientos y validación de funcionalidades.
+- Trabajo en equipo y adaptación a nuevos retos.
+
+### 🚀 Objetivo profesional
+
+Busco una oportunidad como QA Tester Junior o QA Engineer Junior, donde pueda aportar mis conocimientos, fortalecer mis habilidades técnicas y continuar creciendo profesionalmente.
